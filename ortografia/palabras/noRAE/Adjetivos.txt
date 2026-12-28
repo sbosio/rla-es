@@ -115,6 +115,7 @@ policéntrico/GS
 polandés/GS
 postraumático/GS
 posvacacional/S
+preembrionario/GS
 propositivo/GS
 psicosocial/S
 reconducible/S
