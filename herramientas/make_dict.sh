@@ -68,6 +68,7 @@ imprime_ayuda () {
       echo "--rae | -r"
       echo "    Incluir únicamente las palabras pertenecientes al"
       echo "    diccionario de la Real Academia Española."
+      echo "    Se usa junto con --localizacion o --todas."
       echo 
       echo "--localizacion LOC | -l LOC"
       echo "    Crea un diccionario para la localización LOC."
@@ -137,6 +138,9 @@ do
 
     --localizacion | --localización | --locale | -l)
       previa="LOCALIZACIONES" ;;
+
+    --rae | -r)
+      RAE="SÍ" ;;
 
     --todas | -t)
       LOCALIZACIONES=$L10N_DISPONIBLES
