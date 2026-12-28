@@ -11243,6 +11243,7 @@ viticultura/S
 vitivinicultura/S
 vitola/S
 vitoria/S
+vitrificación/S
 vitrina/S
 vitrocerámica/S
 viudedad/S

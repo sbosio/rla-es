@@ -47,6 +47,7 @@ cromita/S
 cromodinámica
 cuantización/S
 desconferencia/S
+desvitrificación/S
 determinabilidad/S
 discretización/S
 eritroblastosis
@@ -75,6 +76,7 @@ modelación/S
 nanoindentación/S
 némesis
 ortotipografía/S
+ovodonación/S
 personalización/S
 preproducción/S			# Contribuida por Sergio Medina
 priorización/S
