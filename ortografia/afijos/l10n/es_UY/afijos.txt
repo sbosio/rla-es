@@ -6715,6 +6715,7 @@ SFX ô estar     éstate   estar
 SFX ô eter      étete    eter
 SFX ô evar      évate    evar
 SFX ô ever      évete    ever
+SFX ô ibir      íbete    ibir
 SFX ô ibrar     íbrate   ibrar
 SFX ô icar      ícate    icar
 SFX ô idar      ídate    idar
