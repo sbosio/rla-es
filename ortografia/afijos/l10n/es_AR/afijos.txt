@@ -227,9 +227,10 @@ PFX u 0         tras      [^es]
 PFX u e         tras      e[^s]
 
 # Prefijo contra-: Significa 'opuesto'.
-# Si se antepone a una palabra que empieza por r, esta se duplica: contraréplica.
-PFX v Y 1
-PFX v 0         contra      .
+# Si se antepone a una palabra que empieza por r, esta se duplica: contrarréplica.
+PFX v Y 2
+PFX v 0         contra      [^r]
+PFX v 0         contrar     r
 
 # Prefijo ex-: Significa 'que fue y ya no es', 'fuera' o 'más allá'. Desde 2010,
 # va pegado a la palabra a la que se aplica, como el resto de prefijos
