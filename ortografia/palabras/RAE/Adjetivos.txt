@@ -11288,6 +11288,7 @@ roncador/SG
 roncero/GS
 ronco/GS
 rondador/SG
+roñoso/GS
 roquero/GS
 roque/SG
 rorante/S
