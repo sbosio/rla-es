@@ -10304,6 +10304,7 @@ tarquia/S
 tarquinada/S
 tarquina/S
 tarreña/S
+tarrina/S
 tartamudez/S
 tartana/S
 tarta/S
